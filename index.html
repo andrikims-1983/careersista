@@ -131,10 +131,11 @@ section{position:relative}
 .big-quote{font-family:var(--display);font-weight:700;font-size:clamp(28px,3.4vw,46px);line-height:1.1;letter-spacing:-.025em}
 .big-quote em{font-family:var(--serif);font-weight:400;color:var(--red)}
 .about-copy p+p{margin-top:18px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink);margin-top:clamp(56px,8vw,96px)}
-@media(min-width:760px){.stats{grid-template-columns:repeat(3,1fr)}}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--ink);margin-top:clamp(56px,8vw,96px)}
+.stats .stat:last-child{grid-column:1/-1}
+@media(min-width:760px){.stats{grid-template-columns:repeat(5,1fr)}.stats .stat:last-child{grid-column:auto}}
 .stat{padding:26px 18px 26px 0;border-bottom:1px solid var(--line)}
-.stat b{display:block;font-family:var(--display);font-weight:800;font-size:clamp(36px,6vw,84px);letter-spacing:-.04em;line-height:1}
+.stat b{display:block;font-family:var(--display);font-weight:800;font-size:clamp(36px,4.6vw,68px);letter-spacing:-.04em;line-height:1}
 .stat span{display:block;font-size:13px;color:var(--muted);margin-top:8px;max-width:20ch;line-height:1.4}
 
 .timeline{margin-top:clamp(72px,9vw,120px)}
@@ -497,12 +498,11 @@ footer{background:var(--ink);color:rgba(255,255,255,.75);padding:72px 0 36px;fon
 <header class="nav" id="nav">
   <div class="wrap nav-in">
     <a href="#top" class="brand" aria-label="SISTA Group">
-      <img src="img/logo.png" alt="">
+      <img src="logo.png" alt="">
       <span>SISTA<small data-i18n="nav.careers">Karier</small></span>
     </a>
     <nav class="nav-links" aria-label="Navigasi utama">
       <a href="#tentang" data-i18n="nav.about">Tentang</a>
-      <a href="#brand" data-i18n="nav.brands">Brand</a>
       <a href="#budaya" data-i18n="nav.culture">Budaya</a>
       <a href="#life" data-i18n="nav.life">Life at SISTA</a>
       <a href="#bertumbuh" data-i18n="nav.growth">Bertumbuh</a>
@@ -522,13 +522,12 @@ footer{background:var(--ink);color:rgba(255,255,255,.75);padding:72px 0 36px;fon
 
 <div class="mobile-menu" id="mmenu" aria-hidden="true">
   <a href="#tentang"><span>01</span><b data-i18n="nav.about">Tentang</b></a>
-  <a href="#brand"><span>02</span><b data-i18n="nav.brands">Brand</b></a>
-  <a href="#budaya"><span>03</span><b data-i18n="nav.culture">Budaya</b></a>
-  <a href="#life"><span>04</span><b data-i18n="nav.life">Life at SISTA</b></a>
-  <a href="#bertumbuh"><span>05</span><b data-i18n="nav.growth">Bertumbuh</b></a>
-  <a href="#kenapa"><span>06</span><b data-i18n="nav.why">Kenapa SISTA</b></a>
-  <a href="#tim"><span>07</span><b data-i18n="nav.team">Tim</b></a>
-  <a href="#lowongan"><span>08</span><b data-i18n="nav.jobs">Lowongan</b></a>
+  <a href="#budaya"><span>02</span><b data-i18n="nav.culture">Budaya</b></a>
+  <a href="#life"><span>03</span><b data-i18n="nav.life">Life at SISTA</b></a>
+  <a href="#bertumbuh"><span>04</span><b data-i18n="nav.growth">Bertumbuh</b></a>
+  <a href="#kenapa"><span>05</span><b data-i18n="nav.why">Kenapa SISTA</b></a>
+  <a href="#tim"><span>06</span><b data-i18n="nav.team">Tim</b></a>
+  <a href="#lowongan"><span>07</span><b data-i18n="nav.jobs">Lowongan</b></a>
   <a href="#lowongan" class="btn btn-red" data-i18n="cta.seeJobs">Lihat Lowongan</a>
 </div>
 
@@ -555,10 +554,9 @@ footer{background:var(--ink);color:rgba(255,255,255,.75);padding:72px 0 36px;fon
       </div>
     </div>
     <div class="hero-media rv">
-      <div class="hero-badge"><span><b>2030</b><span data-i18n="hero.badge">Super Brand No.1</span></span></div>
-      <figure class="f1"><img src="img/drini.jpg" alt="Tim SISTA Group di Outbound &amp; Piknik 2026, Drini Park" fetchpriority="high"><figcaption data-i18n="hero.cap1">Outbound &amp; Piknik 2026 · Drini Park</figcaption></figure>
-      <figure class="f2"><img src="img/training.jpg" alt="Training karyawan SISTA"><figcaption data-i18n="hero.cap2">Training karyawan</figcaption></figure>
-      <figure class="f3"><img src="img/persekutuan.jpg" alt="Tim kantor SISTA"><figcaption data-i18n="hero.cap3">Satu tim, satu keluarga</figcaption></figure>
+      <figure class="f1"><img src="drini.jpg" alt="Tim SISTA Group di Outbound &amp; Piknik 2026, Drini Park" fetchpriority="high"><figcaption data-i18n="hero.cap1">Outbound &amp; Piknik 2026 · Drini Park</figcaption></figure>
+      <figure class="f2"><img src="training.jpg" alt="Training karyawan SISTA"><figcaption data-i18n="hero.cap2">Training karyawan</figcaption></figure>
+      <figure class="f3"><img src="persekutuan.jpg" alt="Tim kantor SISTA"><figcaption data-i18n="hero.cap3">Satu tim, satu keluarga</figcaption></figure>
     </div>
   </div>
   <div class="marquee" aria-hidden="true">
@@ -579,39 +577,16 @@ footer{background:var(--ink);color:rgba(255,255,255,.75);padding:72px 0 36px;fon
       </div>
       <div class="about-copy lead rv d1">
         <p data-i18n="about.p1">SISTA Group adalah importir dan distributor aksesoris lifestyle wanita yang berbasis di Solo. Kami mengimpor langsung dari pabrik terpercaya di luar negeri, lalu menyalurkannya ke toko swalayan, toko fashion, toko kosmetik, gift shop, dan toko alat tulis di seluruh Indonesia — lengkap dengan legalitas impor dan faktur pajak resmi.</p>
-        <p data-i18n="about.p2">Selain sebagai importir, kami membangun brand sendiri — Hanami, Estella, Twinkle, dan Annabelle's — dan mengoperasikan toko offline, gudang distribusi, serta armada pengiriman sendiri. Yang membuat kami berbeda bukan sekadar harga, tetapi <b>pelayanan prima</b> dan komitmen untuk tumbuh bersama mitra.</p>
+        <p data-i18n="about.p2">Kami mengoperasikan toko offline, gudang distribusi, serta armada pengiriman sendiri. Yang membuat kami berbeda bukan sekadar harga, tetapi <b>pelayanan prima</b> dan komitmen untuk tumbuh bersama mitra — dan bersama setiap orang di dalam tim.</p>
       </div>
     </div>
 
     <div class="stats rv">
       <div class="stat"><b>150+</b><span data-i18n="stat.1">orang dalam tim SISTA</span></div>
       <div class="stat"><b>9</b><span data-i18n="stat.2">toko di Solo &amp; Surabaya</span></div>
+      <div class="stat"><b>8,5<small style="font-size:.4em;letter-spacing:0;color:var(--muted)">/10</small></b><span data-i18n="stat.7">skor kepuasan karyawan internal</span></div>
+      <div class="stat"><b>1%</b><span data-i18n="stat.8">turnover karyawan per bulan — tergolong rendah</span></div>
       <div class="stat"><b>1979</b><span data-i18n="stat.6">akar bisnis keluarga di Solo</span></div>
-    </div>
-
-    <div class="timeline">
-      <div class="tl-head">
-        <div>
-          <span class="eyebrow" data-i18n="tl.eye">Perjalanan Kami</span>
-          <h3 class="h-l" style="margin-top:14px" data-i18n="tl.h">Dari toko kelontong <span class="it">ke impian besar.</span></h3>
-        </div>
-        <div class="tl-ctrl">
-          <button type="button" id="tlPrev" aria-label="Sebelumnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
-          <button type="button" id="tlNext" aria-label="Berikutnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-        </div>
-      </div>
-      <div class="tl-track" id="tlTrack">
-        <article class="tl-card"><span class="yr">1979</span><h4 data-i18n="tl.1h">Benih pertama</h4><p data-i18n="tl.1p">Arief Hakim membuka toko kelontong kecil di Solo — awal dari perjalanan keluarga SISTA.</p></article>
-        <article class="tl-card"><span class="yr">2006</span><h4 data-i18n="tl.2h">Merintis distribusi</h4><p data-i18n="tl.2p">Andri Hakim bergabung di Bunga Mas dan merintis bisnis distribusi bersama keluarga.</p></article>
-        <article class="tl-card"><span class="yr">2009</span><h4 data-i18n="tl.3h">Menuju bisnis modern</h4><p data-i18n="tl.3p">Komputerisasi pertama — pencatatan mulai digital, sistem operasional makin tertata hingga 2011.</p></article>
-        <article class="tl-card"><span class="yr">2012</span><h4 data-i18n="tl.4h">Titik balik</h4><p data-i18n="tl.4p">Seluruh hutang lunas — fondasi kuat untuk ekspansi masa depan.</p></article>
-        <article class="tl-card hl"><span class="yr">2019</span><h4 data-i18n="tl.5h">Nama SISTA lahir</h4><p data-i18n="tl.5p">Impor resmi dimulai. SISTA hadir sebagai importir aksesoris wanita tangan pertama.</p></article>
-        <article class="tl-card"><span class="yr">2020</span><h4 data-i18n="tl.6h">SISTA Group berdiri</h4><p data-i18n="tl.6p">Kantor baru dan gudang distribusi pertama beroperasi penuh.</p></article>
-        <article class="tl-card"><span class="yr">2021</span><h4 data-i18n="tl.7h">Transformasi mindset</h4><p data-i18n="tl.7p">Era digital dimulai — pelatihan online menjadi awal transformasi mindset tim.</p></article>
-        <article class="tl-card"><span class="yr">2022–25</span><h4 data-i18n="tl.8h">Tumbuh bersama tim</h4><p data-i18n="tl.8p">Training karyawan, outbound, reward trip untuk tim terbaik, hingga Total Quality Movement di 2025.</p></article>
-        <article class="tl-card hl"><span class="yr">2026</span><h4 data-i18n="tl.9h">Bersyukur &amp; berbagi</h4><p data-i18n="tl.9p">Reward Umroh untuk karyawan, outbound Drini Park, dan CSR untuk keluarga besar SISTA.</p></article>
-        <article class="tl-card future"><span class="yr">2030</span><h4 data-i18n="tl.10h">Tujuan kita</h4><p data-i18n="tl.10p">Super Brand Lifestyle Aksesoris No. 1 di Indonesia. Dan kamu bisa jadi bagian dari perjalanan ini.</p></article>
-      </div>
     </div>
 
     <div class="vm">
@@ -634,35 +609,13 @@ footer{background:var(--ink);color:rgba(255,255,255,.75);padding:72px 0 36px;fon
       <span class="eyebrow" data-i18n="vm.p">Business Purpose</span>
       <p data-i18n="vm.ph">Mendukung UMKM untuk <em>tumbuh bersama</em> dalam bisnis lifestyle aksesoris — dengan membangun kenyamanan, kolaborasi, dan hubungan yang saling menguntungkan.</p>
     </div>
-  </div>
-</section>
-
-<!-- 3. BRANDS -->
-<section class="sec brands" id="brand">
-  <div class="wrap">
-    <div class="sec-head split">
-      <div class="rv">
-        <span class="eyebrow" data-i18n="br.eye">Brand Kami</span>
-        <h2 class="h-l" style="margin-top:16px" data-i18n="br.h">Empat brand, <span class="it">satu standar.</span></h2>
-      </div>
-      <p class="lead rv d1" data-i18n="br.lead">Setiap brand dirancang untuk segmen pasar yang berbeda, namun tetap memegang nilai utama SISTA: kualitas, estetika, dan konsistensi. Brand milik sendiri adalah wujud kepekaan kami membaca tren — dan bagian penting dari perjalanan menuju visi 2030.</p>
-    </div>
-    <div class="brand-grid">
-      <article class="bcard rv"><div class="logo"><img src="img/logo_hanami.jpg" alt="Logo Hanami"></div><div class="prod"><img src="img/prod_hanami.jpg" alt="Produk Hanami: ikat rambut"></div><div class="body"><span class="tag">Premium Accessories</span><h3>Hanami</h3><p data-i18n="br.hanami">Aksesoris rambut premium untuk pelanggan yang menginginkan kualitas di setiap detail.</p></div></article>
-      <article class="bcard rv d1"><div class="logo"><img src="img/logo_estella.jpg" alt="Logo Estella"></div><div class="prod"><img src="img/prod_estella.jpg" alt="Produk Estella: bando"></div><div class="body"><span class="tag">Fashion Accessories</span><h3>Estella</h3><p data-i18n="br.estella">Aksesoris fashion yang mengikuti tren — jepit, bando, dan pelengkap gaya sehari-hari.</p></div></article>
-      <article class="bcard rv d2"><div class="logo"><img src="img/logo_twinkle.jpg" alt="Logo Twinkle"></div><div class="prod"><img src="img/prod_twinkle.jpg" alt="Produk Twinkle: gantungan kunci"></div><div class="body"><span class="tag">My Favourite Keychain</span><h3>Twinkle</h3><p data-i18n="br.twinkle">Gantungan kunci yang lucu dan penuh karakter — favorit di rak toko mitra kami.</p></div></article>
-      <article class="bcard rv d3"><div class="logo"><img src="img/logo_annabelle.jpg" alt="Logo Annabelle's"></div><div class="prod"><img src="img/prod_annabelle.jpg" alt="Produk Annabelle's: tote bag"></div><div class="body"><span class="tag">Lifestyle Collection</span><h3>Annabelle's</h3><p data-i18n="br.annabelle">Koleksi lifestyle — tas dan pouch untuk menemani aktivitas sehari-hari.</p></div></article>
-    </div>
     <div class="stores">
       <div class="stores-head rv">
         <span class="eyebrow" data-i18n="so.eye">Toko Kami</span>
         <h3 class="h-l" style="margin-top:14px" data-i18n="so.h">9 toko, <span class="it">satu keluarga SISTA.</span></h3>
         <p class="lead" style="margin-top:16px" data-i18n="so.p">Toko-toko kami adalah tempat tim SISTA menghadirkan Service Excellence setiap hari — sekaligus showroom bagi mitra bisnis kami.</p>
       </div>
-      <ul class="store-grid"><li class="store-c rv"><span class="sn">01</span><b>Sista<br>Aksesoris</b><small>Solo · Jl. Yos Sudarso No. 26</small></li><li class="store-c rv d1"><span class="sn">02</span><b>Sista<br>Surabaya</b><small>Surabaya · Jl. Kapasan 172</small></li><li class="store-c rv d2"><span class="sn">03</span><b>Sista<br>Collection</b></li><li class="store-c rv d3"><span class="sn">04</span><b>Sista<br>Fancy</b></li><li class="store-c rv"><span class="sn">05</span><b>Sista<br>Jewellery</b></li><li class="store-c rv d1"><span class="sn">06</span><b>Sista<br>Gift</b></li><li class="store-c rv d2"><span class="sn">07</span><b>Sista<br>Bags</b></li><li class="store-c join rv d3"><a href="#lowongan" style="display:contents"><span class="sn" style="color:#fff" data-i18n="so.j1">Bergabung</span><b data-i18n="so.j2">Tim toko kami →</b><small data-i18n="so.j3">Lihat lowongan Kasir Toko</small></a></li></ul>
-    </div>
-    <div class="cats rv">
-      <span data-i18n="cat.1">Aksesoris rambut</span><span data-i18n="cat.2">Makeup &amp; kecantikan</span><span data-i18n="cat.3">Cermin &amp; sisir</span><span data-i18n="cat.4">Botol minum &amp; tumbler</span><span data-i18n="cat.5">Gantungan kunci</span><span data-i18n="cat.6">Tas &amp; pouch</span><span data-i18n="cat.7">Alat tulis kantor</span>
+      <ul class="store-grid"><li class="store-c rv"><span class="sn">01</span><b>Sista<br>Aksesoris</b></li><li class="store-c rv d1"><span class="sn">02</span><b>Sista<br>Surabaya</b></li><li class="store-c rv d2"><span class="sn">03</span><b>Sista<br>Collection</b></li><li class="store-c rv d3"><span class="sn">04</span><b>Sista<br>Fancy</b></li><li class="store-c rv"><span class="sn">05</span><b>Sista<br>Jewellery</b></li><li class="store-c rv d1"><span class="sn">06</span><b>Sista<br>Gift</b></li><li class="store-c rv d2"><span class="sn">07</span><b>Sista<br>Bags</b></li><li class="store-c join rv d3"><a href="#lowongan" style="display:contents"><span class="sn" style="color:#fff" data-i18n="so.j1">Bergabung</span><b data-i18n="so.j2">Tim toko kami →</b><small data-i18n="so.j3">Lihat lowongan Kasir Toko</small></a></li></ul>
     </div>
   </div>
 </section>
@@ -694,25 +647,25 @@ footer{background:var(--ink);color:rgba(255,255,255,.75);padding:72px 0 36px;fon
       <p class="lead rv d1" data-i18n="li.lead">Dari bongkar kontainer di gudang hingga melayani pelanggan di toko, dari sesi training hingga outbound tahunan — beginilah keseharian kami.</p>
     </div>
     <div class="mosaic">
-      <figure class="tile t1 rv"><img src="img/training.jpg" alt=""><figcaption><b data-i18n="li.c1">Create Winner Mentality</b><span data-i18n="li.c1s">Training karyawan bersama</span></figcaption></figure>
-      <figure class="tile t2 rv d1"><img src="img/outbound.jpg" alt=""><figcaption><b data-i18n="li.c2">Outbound · Character Development</b><span>Umbul Sidomukti</span></figcaption></figure>
+      <figure class="tile t1 rv"><img src="training.jpg" alt=""><figcaption><b data-i18n="li.c1">Create Winner Mentality</b><span data-i18n="li.c1s">Training karyawan bersama</span></figcaption></figure>
+      <figure class="tile t2 rv d1"><img src="outbound.jpg" alt=""><figcaption><b data-i18n="li.c2">Outbound · Character Development</b><span>Umbul Sidomukti</span></figcaption></figure>
       <div class="tile t3 quote rv d2"><p data-i18n="li.q">"Kesuksesan bisnis harus memberi manfaat bagi orang banyak."</p><small>SISTA Group</small></div>
-      <figure class="tile t4 rv"><img src="img/container.jpg" alt=""><figcaption><b data-i18n="li.c4">Bongkar kontainer</b><span data-i18n="li.c4s">Impor langsung dari pabrik</span></figcaption></figure>
-      <figure class="tile t5 rv d1"><img src="img/shelves.jpg" alt=""><figcaption><b data-i18n="li.c5">Gudang distribusi Solo</b><span data-i18n="li.c5s">Ribuan SKU siap kirim</span></figcaption></figure>
-      <figure class="tile t6 rv d2"><img src="img/store_solo.jpg" alt=""><figcaption><b>Sista Aksesoris Solo</b><span>Jl. Yos Sudarso No. 26</span></figcaption></figure>
-      <figure class="tile t7 rv"><img src="img/display2.jpg" alt=""><figcaption><b data-i18n="li.c7">Display toko</b><span data-i18n="li.c7s">Showroom untuk mitra B2B</span></figcaption></figure>
-      <figure class="tile t8 rv d1"><img src="img/display4.jpg" alt=""><figcaption><b data-i18n="li.c8">Detail yang terkurasi</b><span data-i18n="li.c8s">Produk dipilih dengan mata yang jeli terhadap tren</span></figcaption></figure>
+      <figure class="tile t4 rv"><img src="container.jpg" alt=""><figcaption><b data-i18n="li.c4">Bongkar kontainer</b><span data-i18n="li.c4s">Impor langsung dari pabrik</span></figcaption></figure>
+      <figure class="tile t5 rv d1"><img src="shelves.jpg" alt=""><figcaption><b data-i18n="li.c5">Gudang distribusi Solo</b><span data-i18n="li.c5s">Ribuan SKU siap kirim</span></figcaption></figure>
+      <figure class="tile t6 rv d2"><img src="store_solo.jpg" alt=""><figcaption><b>Sista Aksesoris Solo</b><span data-i18n="li.c6s">Salah satu dari 9 toko SISTA</span></figcaption></figure>
+      <figure class="tile t7 rv"><img src="display2.jpg" alt=""><figcaption><b data-i18n="li.c7">Display toko</b><span data-i18n="li.c7s">Showroom untuk mitra B2B</span></figcaption></figure>
+      <figure class="tile t8 rv d1"><img src="display4.jpg" alt=""><figcaption><b data-i18n="li.c8">Detail yang terkurasi</b><span data-i18n="li.c8s">Produk dipilih dengan mata yang jeli terhadap tren</span></figcaption></figure>
     </div>
 
     <div class="give">
-      <figure class="give-card rv"><img src="img/umroh.jpg" alt="Penyerahan hadiah Umroh 2026 untuk karyawan SISTA"><figcaption><span class="tagp" data-i18n="gv.t1">Apresiasi Karyawan</span><b data-i18n="gv.h1">Reward Umroh 2026</b><span data-i18n="gv.p1">Kerja adalah ibadah. Sebagai bentuk syukur, SISTA memberangkatkan karyawan untuk menunaikan ibadah Umroh.</span></figcaption></figure>
-      <figure class="give-card rv d1"><img src="img/csr_toilet.jpg" alt="Serah terima bantuan CSR SISTA Group berupa pembangunan toilet"><figcaption><span class="tagp" data-i18n="gv.t2">CSR · Peduli Sesama</span><b data-i18n="gv.h2">Pembangunan toilet untuk karyawan</b><span data-i18n="gv.p2">"Kesuksesan bisnis harus memberi manfaat bagi orang banyak." Bantuan CSR SISTA berupa pembangunan toilet di rumah karyawan.</span></figcaption></figure>
+      <figure class="give-card rv"><img src="umroh.jpg" alt="Penyerahan hadiah Umroh 2026 untuk karyawan SISTA"><figcaption><span class="tagp" data-i18n="gv.t1">Apresiasi Karyawan</span><b data-i18n="gv.h1">Reward Umroh 2026</b><span data-i18n="gv.p1">Kerja adalah ibadah. Sebagai bentuk syukur, SISTA memberangkatkan karyawan untuk menunaikan ibadah Umroh.</span></figcaption></figure>
+      <figure class="give-card rv d1"><img src="csr_toilet.jpg" alt="Serah terima bantuan CSR SISTA Group berupa pembangunan toilet"><figcaption><span class="tagp" data-i18n="gv.t2">CSR · Peduli Sesama</span><b data-i18n="gv.h2">Pembangunan toilet untuk karyawan</b><span data-i18n="gv.p2">"Kesuksesan bisnis harus memberi manfaat bagi orang banyak." Bantuan CSR SISTA berupa pembangunan toilet di rumah karyawan.</span></figcaption></figure>
     </div>
 
     <div class="together">
-      <figure class="tg-card wide rv"><img src="img/drini.jpg" alt="Outbound dan Piknik SISTA Group 2026 di Drini Park"><figcaption><span class="tagp" data-i18n="tg2.t1">Kebersamaan</span><b data-i18n="tg2.h1">Outbound &amp; Piknik 2026 · Drini Park</b><span data-i18n="tg2.p1">Satu hari penuh tawa bersama seluruh keluarga besar SISTA — good vibes only.</span></figcaption></figure>
-      <figure class="tg-card rv"><img src="img/pengajian.jpg" alt="Pengajian dan buka bersama SISTA Group"><figcaption><span class="tagp" data-i18n="tg2.t2">Spirituality</span><b data-i18n="tg2.h2">Pengajian &amp; buka bersama</b><span data-i18n="tg2.p2">Menguatkan iman dan silaturahmi bersama rekan kerja.</span></figcaption></figure>
-      <figure class="tg-card rv d1"><img src="img/persekutuan.jpg" alt="Persekutuan Kristiani karyawan SISTA"><figcaption><span class="tagp" data-i18n="tg2.t3">Spirituality</span><b data-i18n="tg2.h3">Persekutuan Kristiani</b><span data-i18n="tg2.p3">Ruang bagi setiap karyawan untuk bertumbuh dalam iman masing-masing.</span></figcaption></figure>
+      <figure class="tg-card wide rv"><img src="drini.jpg" alt="Outbound dan Piknik SISTA Group 2026 di Drini Park"><figcaption><span class="tagp" data-i18n="tg2.t1">Kebersamaan</span><b data-i18n="tg2.h1">Outbound &amp; Piknik 2026 · Drini Park</b><span data-i18n="tg2.p1">Satu hari penuh tawa bersama seluruh keluarga besar SISTA — good vibes only.</span></figcaption></figure>
+      <figure class="tg-card rv"><img src="pengajian.jpg" alt="Pengajian dan buka bersama SISTA Group"><figcaption><span class="tagp" data-i18n="tg2.t2">Spirituality</span><b data-i18n="tg2.h2">Pengajian &amp; buka bersama</b><span data-i18n="tg2.p2">Menguatkan iman dan silaturahmi bersama rekan kerja.</span></figcaption></figure>
+      <figure class="tg-card rv d1"><img src="persekutuan.jpg" alt="Persekutuan Kristiani karyawan SISTA"><figcaption><span class="tagp" data-i18n="tg2.t3">Spirituality</span><b data-i18n="tg2.h3">Persekutuan Kristiani</b><span data-i18n="tg2.p3">Ruang bagi setiap karyawan untuk bertumbuh dalam iman masing-masing.</span></figcaption></figure>
     </div>
 
     <div class="events rv">
@@ -759,7 +712,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.75);padding:72px 0 36px;fon
         <div class="step rv"><h4 data-i18n="pa.1h">Onboarding budaya</h4><p data-i18n="pa.1p">Program pembekalan karyawan baru: sejarah, company profile, dan budaya SMILE CO.</p></div>
         <div class="step rv d1"><h4 data-i18n="pa.2h">Training karyawan</h4><p data-i18n="pa.2p">Training seperti Create Winner Mentality, outbound pengembangan karakter, dan gerakan Total Quality Movement.</p></div>
         <div class="step rv d2"><h4 data-i18n="pa.3h">Sikap + kinerja</h4><p data-i18n="pa.3p">Kamu dinilai dari attitude dan performa — dua hal yang membedakan karyawan biasa dengan luar biasa.</p></div>
-        <div class="step rv d3"><h4 data-i18n="pa.4h">Naik level</h4><p data-i18n="pa.4p">Bertumbuh ke jenjang yang lebih tinggi dan menjadi ahli di bidangmu, seiring tumbuhnya SISTA.</p></div>
+        <div class="step rv d3"><h4 data-i18n="pa.4h">Naik level</h4><p data-i18n="pa.4p">Bertumbuh ke jenjang yang lebih tinggi dan menjadi ahli di bidangmu — termasuk lewat beasiswa kuliah S1 untuk karyawan.</p></div>
         <div class="step rv d4"><h4 data-i18n="pa.5h">Diapresiasi</h4><p data-i18n="pa.5p">Tim terbaik diganjar reward trip ke Bali dan Bromo–Batu, hingga reward Umroh di 2026.</p></div>
       </div>
     </div>
@@ -779,7 +732,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.75);padding:72px 0 36px;fon
     <div class="why-grid">
       <div class="why rv"><span class="n">01</span><h4 data-i18n="wy.1h">Tumbuh bersama perusahaan yang ambisius</h4><p data-i18n="wy.1p">Visi kami jelas: menjadi Super Brand Lifestyle Aksesoris No. 1 di Indonesia pada 2030. Pekerjaanmu ikut menentukan apakah kita sampai di sana.</p></div>
       <div class="why rv d1"><span class="n">02</span><h4 data-i18n="wy.2h">Belajar setiap hari</h4><p data-i18n="wy.2p">Training karyawan yang rutin, outbound untuk pengembangan karakter, dan pemimpin yang terus belajar bersama tim.</p></div>
-      <div class="why rv d2"><span class="n">03</span><h4 data-i18n="wy.3h">Ruang untuk naik level</h4><p data-i18n="wy.3p">Mengangkat setiap insan agar bertumbuh ke jenjang yang lebih tinggi adalah bagian dari misi perusahaan — bukan sekadar janji.</p></div>
+      <div class="why rv d2"><span class="n">03</span><h4 data-i18n="wy.3h">Beasiswa kuliah S1</h4><p data-i18n="wy.3p">SISTA memberikan beasiswa kuliah S1 untuk 2 karyawan. Mengangkat setiap insan agar bertumbuh ke jenjang yang lebih tinggi adalah bagian dari misi kami — bukan sekadar janji.</p></div>
       <div class="why rv"><span class="n">04</span><h4 data-i18n="wy.4h">Kerja keras yang dihargai</h4><p data-i18n="wy.4p">Reward trip ke Bali dan Bromo–Batu untuk tim terbaik, hingga reward Umroh untuk karyawan di 2026.</p></div>
       <div class="why rv d1"><span class="n">05</span><h4 data-i18n="wy.5h">Kerja yang bermakna</h4><p data-i18n="wy.5p">Bekerja sebagai ibadah, dalam perusahaan yang aktif berbagi — dari donasi bencana hingga pembangunan toilet untuk karyawan.</p></div>
       <div class="why rv d2"><span class="n">06</span><h4 data-i18n="wy.6h">Kebersamaan yang hangat</h4><p data-i18n="wy.6p">Outbound tahunan, perayaan anniversary, dan tim yang saling mendukung. Di SISTA, kita menang bersama.</p></div>
@@ -793,7 +746,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.75);padding:72px 0 36px;fon
 <section class="sec team" id="tim">
   <div class="wrap">
     <div class="ceo">
-      <div class="ceo-photo rv"><span class="tag">CEO &amp; FOUNDER</span><img src="img/ceo.jpg" alt="Andri Hakim, CEO dan Founder SISTA Group"></div>
+      <div class="ceo-photo rv"><span class="tag">CEO &amp; FOUNDER</span><img src="ceo.jpg" alt="Andri Hakim, CEO dan Founder SISTA Group"></div>
       <div class="rv d1">
         <span class="eyebrow" data-i18n="tm.eye">Temui Tim Kami</span>
         <blockquote style="margin-top:22px" data-i18n="tm.q">"Mari memulai perjalanan sukses <em>bersama dengan SISTA.</em>"</blockquote>
@@ -811,7 +764,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.75);padding:72px 0 36px;fon
       <div class="leader rv d3"><span class="av">04</span><div><b data-i18n="tf.4">Toko &amp; Layanan</b><span class="role" data-i18n="tf.4p">Service excellence di toko Solo &amp; Surabaya</span></div></div>
       <div class="leader rv"><span class="av">05</span><div><b data-i18n="tf.5">Human Resources</b><span class="role" data-i18n="tf.5p">Budaya, rekrutmen &amp; pengembangan</span></div></div>
       <div class="leader rv d1"><span class="av">06</span><div><b data-i18n="tf.6">Accounting &amp; Finance</b><span class="role" data-i18n="tf.6p">Laporan yang akurat 100%</span></div></div>
-      <div class="leader rv d2"><span class="av">07</span><div><b data-i18n="tf.7">Brand &amp; Produk</b><span class="role" data-i18n="tf.7p">Hanami, Estella, Twinkle, Annabelle's</span></div></div>
+      <div class="leader rv d2"><span class="av">07</span><div><b data-i18n="tf.7">Brand &amp; Produk</b><span class="role" data-i18n="tf.7p">Kurasi &amp; pengembangan produk</span></div></div>
       <div class="join-card rv d3"><b data-i18n="tm.join">Kursi berikutnya bisa jadi milikmu.</b><a href="#lowongan"><span data-i18n="cta.seeJobs">Lihat Lowongan</span> →</a></div>
     </div>
   </div>
@@ -868,7 +821,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.75);padding:72px 0 36px;fon
   <div class="wrap">
     <div class="foot">
       <div>
-        <a href="#top" class="brand"><img src="img/logo.png" alt="" width="36" height="36"><span>SISTA Group</span></a>
+        <a href="#top" class="brand"><img src="logo.png" alt="" width="36" height="36"><span>SISTA Group</span></a>
         <p style="margin-top:16px;max-width:36ch" data-i18n="ft.about">Importir &amp; brand aksesoris lifestyle wanita. Tumbuh bersama UMKM Indonesia sejak 2020, berakar dari bisnis keluarga sejak 1979.</p>
       </div>
       <div><h6 data-i18n="ft.loc">Lokasi</h6><ul><li><b style="color:#fff">Sista Aksesoris Solo</b><br>Jl. Yos Sudarso No. 26, Solo</li><li><b style="color:#fff">Sista Surabaya</b><br>Jl. Kapasan 172, Surabaya</li></ul></div>
@@ -984,8 +937,8 @@ const EN = {
 "nav.careers":"Careers","nav.about":"About","nav.brands":"Brands","nav.culture":"Culture","nav.life":"Life at SISTA","nav.growth":"Growth","nav.why":"Why SISTA","nav.team":"Team","nav.jobs":"Jobs",
 "cta.apply":"Apply Now","cta.seeJobs":"See Open Roles","cta.meet":"Meet SISTA",
 "hero.pill":"We're hiring","hero.pill2":"Solo · Surabaya · Across Indonesia","hero.sub":"Build your future with SISTA.","hero.lead":"From a small shop in Solo in 1979 to serving thousands of retail partners across Indonesia, and we're only getting started. We're looking for people who want to grow, lead and build something meaningful.","hero.badge":"Super Brand No.1","hero.cap1":"Outbound & Picnic 2026 · Drini Park","hero.cap2":"Employee training","hero.cap3":"One team, one family",
-"about.eye":"About SISTA","about.h":"We're not just building a business — <em>we're building a legacy.</em>","about.p1":"SISTA Group is an importer and distributor of women's lifestyle accessories based in Solo. We import directly from trusted overseas factories and supply supermarkets, fashion stores, beauty shops, gift shops and stationery stores across Indonesia, with licensed imports and official tax invoices.","about.p2":"Beyond importing, we build our own brands (Hanami, Estella, Twinkle and Annabelle's) and run our own stores, distribution warehouse and delivery fleet. What sets us apart isn't just price but <b>excellent service</b> and a commitment to growing together with our partners.",
-"stat.1":"people on the SISTA team","stat.2":"stores in Solo & Surabaya","stat.6":"family business roots in Solo",
+"about.eye":"About SISTA","about.h":"We're not just building a business — <em>we're building a legacy.</em>","about.p1":"SISTA Group is an importer and distributor of women's lifestyle accessories based in Solo. We import directly from trusted overseas factories and supply supermarkets, fashion stores, beauty shops, gift shops and stationery stores across Indonesia, with licensed imports and official tax invoices.","about.p2":"We run our own stores, distribution warehouse and delivery fleet. What sets us apart isn't just price but <b>excellent service</b> and a commitment to growing together with our partners, and with everyone on our team.",
+"stat.1":"people on the SISTA team","stat.2":"stores in Solo & Surabaya","stat.7":"internal employee satisfaction score","stat.8":"monthly employee turnover, a low rate","stat.6":"family business roots in Solo",
 "tl.eye":"Our Journey","tl.h":"From a corner shop <span class=\"it\">to a big dream.</span>","tl.1h":"The first seed","tl.1p":"Arief Hakim opens a small grocery shop in Solo, the start of the SISTA family journey.","tl.2h":"Building distribution","tl.2p":"Andri Hakim joins Bunga Mas and builds the distribution business with the family.","tl.3h":"Going modern","tl.3p":"First computerisation: records go digital, and operations become more structured through 2011.","tl.4h":"A turning point","tl.4p":"All debt paid off, a strong foundation for future expansion.","tl.5h":"SISTA is born","tl.5p":"Official imports begin. SISTA launches as a first-hand importer of women's accessories.","tl.6h":"SISTA Group founded","tl.6p":"A new office and the first distribution warehouse are fully operational.","tl.7h":"A mindset shift","tl.7p":"The digital era begins, with online training kicking off the team's mindset shift.","tl.8h":"Growing as a team","tl.8p":"Employee training, outbounds and reward trips for top teams, leading to the Total Quality Movement in 2025.","tl.9h":"Gratitude & giving","tl.9p":"An Umrah reward for employees, an outbound at Drini Park and CSR for the SISTA family.","tl.10h":"Our goal","tl.10p":"Indonesia's No. 1 Lifestyle Accessories Super Brand. And you can be part of the journey.",
 "vm.v":"Vision","vm.vh":"To become Indonesia's No. 1 Lifestyle Accessories Super Brand.","vm.m":"Mission","vm.m1":"To be a company grounded in spiritual values, shaping every employee into a person of faith and devotion.","vm.m2":"To partner with as many customers as possible to create new jobs and reduce unemployment in Indonesia.","vm.m3":"To raise the dignity of everyone in the company so they keep growing and levelling up into skilled experts in their field.","vm.m4":"To contribute to the nation through social missions and efforts to reduce poverty in Indonesia.","vm.p":"Business Purpose","vm.ph":"Supporting small businesses (UMKM) to <em>grow together</em> in lifestyle accessories by building comfort, collaboration and mutually beneficial relationships.",
 "br.eye":"Our Brands","br.h":"Four brands, <span class=\"it\">one standard.</span>","br.lead":"Each brand is designed for a different market segment, while holding SISTA's core values of quality, aesthetics and consistency. Our own brands express our sharp eye for trends, and they are an important part of our journey toward the 2030 vision.","br.hanami":"Premium hair accessories for customers who want quality in every detail.","br.estella":"On-trend fashion accessories: clips, headbands and everyday style pieces.","br.twinkle":"Cute keychains full of character, a favourite on our partners' shelves.","br.annabelle":"A lifestyle collection of bags and pouches for everyday life.","cat.1":"Hair accessories","cat.2":"Makeup & beauty","cat.3":"Mirrors & combs","cat.4":"Bottles & tumblers","cat.5":"Keychains","cat.6":"Bags & pouches","cat.7":"Stationery","so.eye":"Our Stores","so.h":"9 stores, <span class=\"it\">one SISTA family.</span>","so.j1":"Join","so.j2":"Our store team →","so.j3":"See Store Cashier openings","so.p":"Our stores are where the SISTA team delivers Service Excellence every day, and they double as showrooms for our business partners.",
@@ -995,14 +948,14 @@ const EN = {
 "tg2.t1":"Togetherness","tg2.h1":"Outbound & Picnic 2026 · Drini Park","tg2.p1":"A full day of laughter with the whole SISTA family. Good vibes only.","tg2.t2":"Spirituality","tg2.h2":"Islamic study & iftar together","tg2.p2":"Strengthening faith and bonds with colleagues.","tg2.t3":"Spirituality","tg2.h3":"Christian fellowship","tg2.p3":"Space for every employee to grow in their own faith.","ev.1":"Outbound at Umbul Sidomukti","ev.3":"Bali reward trip for top teams","ev.4":"3rd anniversary","ev.5":"Tubing outbound in Klaten","ev.6":"Bromo–Batu reward trip","ev.7":"4th anniversary","ev.9":"Strengthening culture & systems","ev.10":"Total Quality Movement","ev.11":"5th anniversary","ev.12":"Rafting outbound on the Elo River","ev.13":"CSR: donation for disaster victims in North Sumatra & Aceh Tamiang via PMI",
 "gr.eye":"Growth & Careers","gr.h":"Here, you <span class=\"it\">level up.</span>","gr.lead":"Our mission is to raise the dignity of everyone in the company, so they keep moving forward, growing and levelling up into skilled experts in their field.",
 "st.eye":"Who we're looking for","st.h":"WE'RE<br>LOOKING FOR <span>STARS.</span>","st.p":"At SISTA, attitude matters as much as performance. A positive attitude plus strong performance is the future of this company. And if your attitude is right, we'll help you build the skills.","st.s1":"GOOD attitude · GOOD performance","st.n1":"Star","st.d1":"This is who SISTA is looking for. You are the future of this company.","st.s2":"GOOD attitude · Growing performance","st.n2":"Potential","st.d2":"Your attitude is right, so now build your skills. There's plenty of room to grow.",
-"pa.eye":"Your Growth Path","pa.h":"From day one <span class=\"it\">to leading.</span>","pa.1h":"Culture onboarding","pa.1p":"A new-hire programme covering our history, company profile and SMILE CO culture.","pa.2h":"Employee training","pa.2p":"Training such as Create Winner Mentality, character-building outbounds and the Total Quality Movement.","pa.3h":"Attitude + performance","pa.3p":"You're assessed on attitude and performance, the two things that set ordinary employees apart from extraordinary ones.","pa.4h":"Level up","pa.4p":"Grow into higher roles and become an expert in your field as SISTA grows.","pa.5h":"Recognised","pa.5p":"Top teams have earned reward trips to Bali and Bromo–Batu, and in 2026 an Umrah reward.",
-"wy.eye":"Why SISTA","wy.h":"Not just a place to work. <span class=\"it\">A place to grow.</span>","wy.lead":"Here's what we offer people who are ready to go beyond their limits.","wy.1h":"Grow with an ambitious company","wy.1p":"Our vision is clear: to become Indonesia's No. 1 Lifestyle Accessories Super Brand by 2030. Your work helps decide whether we get there.","wy.2h":"Learn every day","wy.2p":"Regular employee training, character-building outbounds and leaders who keep learning alongside the team.","wy.3h":"Room to level up","wy.3p":"Helping everyone grow into higher roles is part of the company's mission, not just a promise.","wy.4h":"Hard work is rewarded","wy.4p":"Reward trips to Bali and Bromo–Batu for top teams, and an Umrah reward for employees in 2026.","wy.5h":"Meaningful work","wy.5p":"Work as worship, in a company that actively gives back, from disaster relief to building a toilet for an employee.","wy.6h":"A warm, close team","wy.6p":"Yearly outbounds, anniversary celebrations and a team that supports each other. At SISTA, we win together.",
-"tf.1":"Sales","tf.1p":"Serving thousands of retail partners","tf.2":"Marketing","tf.2p":"Brand, digital & campaigns","tf.3":"Supply Chain","tf.3p":"Imports, warehouse & delivery","tf.4":"Stores & Service","tf.4p":"Service excellence in Solo & Surabaya","tf.5":"Human Resources","tf.5p":"Culture, recruitment & development","tf.6":"Accounting & Finance","tf.6p":"100% accurate reporting","tf.7":"Brand & Product","tf.7p":"Hanami, Estella, Twinkle, Annabelle's",
+"pa.eye":"Your Growth Path","pa.h":"From day one <span class=\"it\">to leading.</span>","pa.1h":"Culture onboarding","pa.1p":"A new-hire programme covering our history, company profile and SMILE CO culture.","pa.2h":"Employee training","pa.2p":"Training such as Create Winner Mentality, character-building outbounds and the Total Quality Movement.","pa.3h":"Attitude + performance","pa.3p":"You're assessed on attitude and performance, the two things that set ordinary employees apart from extraordinary ones.","pa.4h":"Level up","pa.4p":"Grow into higher roles and become an expert in your field, including through S1 university scholarships for employees.","pa.5h":"Recognised","pa.5p":"Top teams have earned reward trips to Bali and Bromo–Batu, and in 2026 an Umrah reward.",
+"wy.eye":"Why SISTA","wy.h":"Not just a place to work. <span class=\"it\">A place to grow.</span>","wy.lead":"Here's what we offer people who are ready to go beyond their limits.","wy.1h":"Grow with an ambitious company","wy.1p":"Our vision is clear: to become Indonesia's No. 1 Lifestyle Accessories Super Brand by 2030. Your work helps decide whether we get there.","wy.2h":"Learn every day","wy.2p":"Regular employee training, character-building outbounds and leaders who keep learning alongside the team.","wy.3h":"S1 university scholarships","wy.3p":"SISTA provides S1 (bachelor's degree) scholarships for 2 employees. Helping everyone grow to a higher level is part of our mission, not just a promise.","wy.4h":"Hard work is rewarded","wy.4p":"Reward trips to Bali and Bromo–Batu for top teams, and an Umrah reward for employees in 2026.","wy.5h":"Meaningful work","wy.5p":"Work as worship, in a company that actively gives back, from disaster relief to building a toilet for an employee.","wy.6h":"A warm, close team","wy.6p":"Yearly outbounds, anniversary celebrations and a team that supports each other. At SISTA, we win together.",
+"tf.1":"Sales","tf.1p":"Serving thousands of retail partners","tf.2":"Marketing","tf.2p":"Brand, digital & campaigns","tf.3":"Supply Chain","tf.3p":"Imports, warehouse & delivery","tf.4":"Stores & Service","tf.4p":"Service excellence in Solo & Surabaya","tf.5":"Human Resources","tf.5p":"Culture, recruitment & development","tf.6":"Accounting & Finance","tf.6p":"100% accurate reporting","tf.7":"Brand & Product","tf.7p":"Product curation & development",
 "gv.t1":"Employee recognition","gv.h1":"Umrah Reward 2026","gv.p1":"Work is worship. As an expression of gratitude, SISTA sends employees on the Umrah pilgrimage.","gv.t2":"CSR · Caring for others","gv.h2":"Building a toilet for an employee","gv.p2":"\"Business success should benefit many people.\" SISTA's CSR support built a toilet at an employee's home.","ev.14":"Umrah reward for employees","ev.15":"CSR: building a toilet for an employee","ev.16":"Outbound at Drini Park",
 "tm.eye":"Meet Our Team","tm.q":"\"Let's start a journey to success <em>together with SISTA.</em>\"","tm.f1":"20+ years in distribution & retail","tm.f3":"Visionary behind Indonesia's No. 1 Super Brand 2030","tm.join":"The next seat could be yours.",
 "jb.eye":"Career Opportunities","jb.h":"Find your role <span class=\"it\">in this journey.</span>","jb.lead":"SISTA keeps growing, and we need the best people in every function. Click a role to see its description, then apply in two minutes.","jb.search":"Search roles…","jb.empty":"No matching roles yet. Try another filter, or send an open application.","jb.note":"<b>Can't find the right role?</b> Send an open application. We're always looking for young talent and professionals with a good attitude and a drive to learn. SISTA never charges any fee during recruitment.","jb.open":"Send an Open Application",
 "ask.eye":"Questions?","ask.h":"Ask about openings & careers at SISTA.","ask.p":"Contact our HR team directly, or follow the SISTA team's daily life on Instagram.","ask.cta":"Ask on WhatsApp","ft.ig":"— careers info","ct.eye":"Join us","ct.h":"Ready to go beyond your limits?","ct.s":"Your future starts with one step.",
-"ft.about":"Importer & brand house for women's lifestyle accessories. Growing with Indonesian small businesses since 2020, with family business roots going back to 1979.","ft.loc":"Locations","ft.ex":"Explore","ft.fo":"Follow us","ft.fraud":"SISTA never charges any fee during recruitment.",
+"ft.about":"Importer & brand house for women's lifestyle accessories. Growing with Indonesian small businesses since 2020, with family business roots going back to 1979.","ft.loc":"Locations","ft.loc1":"Head office & warehouse in Solo","ft.loc2":"9 stores in Solo & Surabaya","li.c6s":"One of SISTA's 9 stores","ft.ex":"Explore","ft.fo":"Follow us","ft.fraud":"SISTA never charges any fee during recruitment.",
 "fm.eye":"Application Form","fm.h":"Let's start your journey.","fm.pos":"Role you're applying for","fm.name":"Full name","fm.wa":"WhatsApp number","fm.city":"City of residence","fm.link":"CV / LinkedIn / Portfolio link","fm.msg":"Why do you want to grow with SISTA?","fm.ok":"I agree that this data may be used for SISTA Group's recruitment process.","fm.submit":"Continue","fm.req":"Required","fm.waErr":"Enter a valid number","fm.mailErr":"Enter a valid email","fm.doneH":"One more step!","fm.doneP":"Send your application to the SISTA HR team via WhatsApp. We've prepared the message below, just press send.","fm.hr":"SISTA HR WhatsApp:","fm.wa2":"Send via WhatsApp","fm.copy":"Copy message"
 };
 const UI = {
@@ -1021,7 +974,6 @@ function setLang(l){
   $$("[data-i18n]").forEach(el=>{const k=el.dataset.i18n; const v = l==="en"?EN[k]:ID[k]; if(v!=null) el.innerHTML=v;});
   $("#jobQ").placeholder=UI[l].ph;
   $$(".lang button").forEach(b=>b.setAttribute("aria-pressed", b.dataset.lang===l));
-  $("#tlPrev").setAttribute("aria-label",UI[l].prev); $("#tlNext").setAttribute("aria-label",UI[l].next);
   $$("[data-wa-q]").forEach(a=>a.href="https://wa.me/"+CONFIG.hrWhatsApp+"?text="+(l==="en"?"Hello%20SISTA%20Group%20HR%20team%2C%20I%27d%20like%20to%20ask%20about%20openings%20and%20careers%20at%20SISTA.":"Halo%20Tim%20HR%20SISTA%20Group%2C%20saya%20ingin%20bertanya%20tentang%20lowongan%20dan%20karier%20di%20SISTA."));
   renderSmile(curSmile,false); renderFilters(); renderJobs(); fillPositions();
   try{localStorage.setItem("sista-lang",l)}catch(e){}
@@ -1037,7 +989,7 @@ const burger=$("#burger");
 function menu(open){document.body.classList.toggle("menu-open",open);burger.setAttribute("aria-expanded",open);$("#mmenu").setAttribute("aria-hidden",!open);document.body.style.overflow=open?"hidden":""}
 burger.addEventListener("click",()=>menu(!document.body.classList.contains("menu-open")));
 $$("#mmenu a").forEach(a=>a.addEventListener("click",()=>menu(false)));
-const secs=["tentang","brand","budaya","life","bertumbuh","tim","lowongan"].map(id=>document.getElementById(id));
+const secs=["tentang","budaya","life","bertumbuh","tim","lowongan"].map(id=>document.getElementById(id));
 const navIO=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){$$(".nav-links a").forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+e.target.id))}})},{rootMargin:"-45% 0px -50% 0px"});
 secs.forEach(s=>navIO.observe(s));
 
@@ -1046,9 +998,6 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 $$(".rv").forEach(el=>io.observe(el));
 
 /* TIMELINE */
-const tl=$("#tlTrack");
-$("#tlNext").onclick=()=>tl.scrollBy({left:316,behavior:"smooth"});
-$("#tlPrev").onclick=()=>tl.scrollBy({left:-316,behavior:"smooth"});
 
 /* SMILECO */
 let curSmile=0;
